@@ -1,8 +1,8 @@
 # Token Radar — Build the best token launch radar
 
 [![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
-[![rank](https://make.fun/badge/mehrshad22020/token-radar-makefun/rank.svg)](https://make.fun/bounty/token-radar-01)
-[![reward](https://make.fun/badge/mehrshad22020/token-radar-makefun/reward.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/mehrshad22020/token-radar-makefun/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/mehrshad22020/token-radar-makefun/reward.svg)](https://make.fun/bounty/token-radar-01)
 
 Which pre-token protocol is worth farming next — and what to do about it.
 
